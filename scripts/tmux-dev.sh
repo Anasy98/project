@@ -49,14 +49,14 @@ attach_session() {
 
 case "$MODE" in
   next)
-    start_window "next" "bun run next dev --webpack"
+    start_window "next" "bun run next dev"
     ;;
   stripe)
     start_window "stripe" "bun run stripe:listen"
     ;;
   all)
     start_window "stripe" "bun run stripe:listen"
-    start_window "next" "bun run next dev --webpack"
+    start_window "next" "bun run next dev"
     ;;
   stop)
     if tmux has-session -t "$SESSION" 2>/dev/null; then

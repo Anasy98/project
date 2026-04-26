@@ -1,11 +1,21 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import dynamic from "next/dynamic";
 import { StatsCards } from "./stats-cards";
-import { RevenueChart } from "./revenue-chart";
 import { TopProductsTable } from "./top-products-table";
 import { RecentOrdersFeed } from "./recent-orders-feed";
 import { InventoryAlerts } from "./inventory-alerts";
+
+const RevenueChart = dynamic(
+  () => import("./revenue-chart").then((m) => m.RevenueChart),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="h-75 animate-pulse rounded-lg bg-muted" />
+    ),
+  },
+);
 
 interface SummaryData {
   totalRevenue: number;

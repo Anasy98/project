@@ -38,12 +38,8 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  reactCompiler: false,
-  transpilePackages: [
-    "payload-auth",
-    "@payloadcms/richtext-lexical",
-    "@payloadcms/plugin-ecommerce",
-  ],
+  reactCompiler: true,
+  transpilePackages: ["payload-auth"],
 };
 
 export default withPayload(nextConfig);

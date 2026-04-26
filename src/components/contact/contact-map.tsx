@@ -1,13 +1,30 @@
 "use client";
 
-import {
-  Map,
-  MapTileLayer,
-  MapMarker,
-  MapPopup,
-  MapZoomControl,
-} from "@/components/ui/map";
+import dynamic from "next/dynamic";
 import { MapPinIcon } from "lucide-react";
+
+const Map = dynamic(() => import("@/components/ui/map").then((m) => m.Map), {
+  ssr: false,
+  loading: () => (
+    <div className="h-60 animate-pulse rounded-xl border border-border/50 bg-muted" />
+  ),
+});
+const MapTileLayer = dynamic(
+  () => import("@/components/ui/map").then((m) => m.MapTileLayer),
+  { ssr: false },
+);
+const MapMarker = dynamic(
+  () => import("@/components/ui/map").then((m) => m.MapMarker),
+  { ssr: false },
+);
+const MapPopup = dynamic(
+  () => import("@/components/ui/map").then((m) => m.MapPopup),
+  { ssr: false },
+);
+const MapZoomControl = dynamic(
+  () => import("@/components/ui/map").then((m) => m.MapZoomControl),
+  { ssr: false },
+);
 
 const SF_CENTER = [37.7749, -122.4194] as [number, number];
 
