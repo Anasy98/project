@@ -4,7 +4,7 @@ const messages: ContactMessages = {
   // Page metadata
   metaTitle: "اتصل بنا",
   metaDescription:
-    "تواصل مع فريق SaaSTARTER. يسعدنا سماع رأيك — سواء كان سؤالاً أو ملاحظات أو استفسار شراكة.",
+    "تواصل مع فريق Kinza. يسعدنا سماع رأيك — سواء كان سؤالاً أو ملاحظات أو استفسار شراكة.",
 
   // Page heading
   pageTitle: "تواصل معنا.",
@@ -13,7 +13,7 @@ const messages: ContactMessages = {
 
   // Contact info
   emailLabel: "البريد الإلكتروني",
-  emailValue: "hello@saastarter.dev",
+  emailValue: "hello@kinza.dev",
   emailDescription: "نهدف للرد خلال 24 ساعة.",
 
   locationLabel: "الموقع",

@@ -131,9 +131,15 @@ export function Header({
           {/* Logo */}
           <Link
             href="/"
-            className="font-serif text-xl font-bold tracking-tight text-foreground hover:text-primary transition-colors"
+            className="font-sans text-xl font-bold tracking-tight text-foreground hover:text-primary transition-colors"
           >
-            SaaSTARTER
+            <span className="inline-flex items-center gap-1.5">
+              <span
+                aria-hidden
+                className="inline-block size-2.5 rounded-full bg-primary"
+              />
+              KINZA
+            </span>
           </Link>
 
           {/* Desktop Navigation - centered on the page */}

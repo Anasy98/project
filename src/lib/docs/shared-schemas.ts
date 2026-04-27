@@ -280,7 +280,7 @@ export const apiTags: OpenAPIV3_1.TagObject[] = [
 
 /** Full API info (includes admin/internal docs). */
 export const apiInfo: OpenAPIV3_1.InfoObject = {
-  title: "SaaSTARTER API",
+  title: "Kinza API",
   version: "1.0.0",
   description:
     "Enterprise-grade SaaS API with ecommerce, authentication, and content management.\n\n" +
@@ -305,7 +305,7 @@ export const apiInfo: OpenAPIV3_1.InfoObject = {
 
 /** Public storefront API info (consumer-facing docs). */
 export const publicApiInfo: OpenAPIV3_1.InfoObject = {
-  title: "SaaSTARTER Storefront API",
+  title: "Kinza Storefront API",
   version: "1.0.0",
   description:
     "API for building storefronts and ecommerce experiences.\n\n" +

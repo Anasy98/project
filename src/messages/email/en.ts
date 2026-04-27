@@ -1,6 +1,6 @@
 const emailEn = {
   // Brand
-  brandName: "SaaSTARTER",
+  brandName: "Kinza",
 
   // Order Confirmation
   orderConfirmed: "Order Confirmed",
@@ -24,7 +24,7 @@ const emailEn = {
   // Generic branded email
   didNotRequest:
     "If you didn't request this, you can safely ignore this email.",
-  allRightsReserved: "© {year} SaaSTARTER. All rights reserved.",
+  allRightsReserved: "© {year} Kinza. All rights reserved.",
 
   // Order Confirmation Text (plain text)
   orderConfirmedText: "ORDER CONFIRMED",

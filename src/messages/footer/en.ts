@@ -12,8 +12,9 @@ const messages = {
   github: "GitHub",
   twitter: "Twitter",
   linkedin: "LinkedIn",
-  tagline: "Production-ready Next.js SaaS template. Ship your product faster.",
-  copyright: "\u00A9 2026 SaaSTARTER. All rights reserved.",
+  tagline:
+    "Exclusive Kinza soda in Denmark — fresh flavors delivered to businesses.",
+  copyright: "\u00A9 2026 Kinza Danmark. All rights reserved.",
 
   // Developers
   developers: "Developers",

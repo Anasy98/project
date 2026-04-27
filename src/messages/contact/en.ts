@@ -2,7 +2,7 @@ const messages = {
   // Page metadata
   metaTitle: "Contact Us",
   metaDescription:
-    "Get in touch with the SaaSTARTER team. We'd love to hear from you — whether it's a question, feedback, or partnership inquiry.",
+    "Get in touch with the Kinza team. We'd love to hear from you — whether it's a question, feedback, or partnership inquiry.",
 
   // Page heading
   pageTitle: "Get in touch.",
@@ -11,7 +11,7 @@ const messages = {
 
   // Contact info
   emailLabel: "Email",
-  emailValue: "hello@saastarter.dev",
+  emailValue: "hello@kinza.dev",
   emailDescription: "We aim to respond within 24 hours.",
 
   locationLabel: "Location",

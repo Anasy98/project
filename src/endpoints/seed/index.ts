@@ -18,37 +18,37 @@ const faqSeedData = [
   {
     order: 1,
     en: {
-      question: "What is SaaSTARTER?",
+      question: "What is Kinza?",
       answer:
-        "SaaSTARTER is a production-grade Next.js SaaS starter kit that eliminates months of boilerplate work. It ships with everything you need — from SEO-optimized marketing pages to Stripe-powered e-commerce and multi-provider authentication. Choose a tier that matches your needs, customize it to your brand, and launch your product while your competitors are still setting up their dev environment.",
+        "Kinza is a production-grade Next.js SaaS starter kit that eliminates months of boilerplate work. It ships with everything you need — from SEO-optimized marketing pages to Stripe-powered e-commerce and multi-provider authentication. Choose a tier that matches your needs, customize it to your brand, and launch your product while your competitors are still setting up their dev environment.",
     },
     ar: {
-      question: "ما هو SaaSTARTER؟",
+      question: "ما هو Kinza؟",
       answer:
-        "SaaSTARTER هو قالب SaaS احترافي جاهز للإنتاج مبني على Next.js يزيل أشهر من العمل التكراري. يأتي بكل ما تحتاجه — من صفحات تسويقية مُحسَّنة لمحركات البحث إلى تجارة إلكترونية مدعومة بـ Stripe ومصادقة متعددة المزودين. اختر المستوى المناسب لاحتياجاتك، خصصه لعلامتك التجارية، وأطلق منتجك بينما منافسوك لا يزالون يُعدّون بيئة التطوير.",
+        "Kinza هو قالب SaaS احترافي جاهز للإنتاج مبني على Next.js يزيل أشهر من العمل التكراري. يأتي بكل ما تحتاجه — من صفحات تسويقية مُحسَّنة لمحركات البحث إلى تجارة إلكترونية مدعومة بـ Stripe ومصادقة متعددة المزودين. اختر المستوى المناسب لاحتياجاتك، خصصه لعلامتك التجارية، وأطلق منتجك بينما منافسوك لا يزالون يُعدّون بيئة التطوير.",
     },
     es: {
-      question: "¿Qué es SaaSTARTER?",
+      question: "¿Qué es Kinza?",
       answer:
-        "SaaSTARTER es un kit de inicio SaaS de nivel producción construido con Next.js que elimina meses de trabajo repetitivo. Incluye todo lo que necesitas — desde páginas de marketing optimizadas para SEO hasta e-commerce con Stripe y autenticación multi-proveedor. Elige el nivel que se ajuste a tus necesidades, personalízalo para tu marca y lanza tu producto mientras tu competencia aún está configurando su entorno de desarrollo.",
+        "Kinza es un kit de inicio SaaS de nivel producción construido con Next.js que elimina meses de trabajo repetitivo. Incluye todo lo que necesitas — desde páginas de marketing optimizadas para SEO hasta e-commerce con Stripe y autenticación multi-proveedor. Elige el nivel que se ajuste a tus necesidades, personalízalo para tu marca y lanza tu producto mientras tu competencia aún está configurando su entorno de desarrollo.",
     },
   },
   {
     order: 2,
     en: {
-      question: "What tech stack does SaaSTARTER use?",
+      question: "What tech stack does Kinza use?",
       answer:
-        "SaaSTARTER is built on a modern, battle-tested stack: TypeScript, Next.js (App Router), React, Tailwind CSS v4, ShadCN for UI components, Zod for schema validation, Better-Auth for authentication, Stripe for payments, GraphQL and RESTful API support, SQLite for the database, PayloadCMS for content management, and Lenis for buttery-smooth scrolling. Everything is TypeScript-first with strict mode enabled.",
+        "Kinza is built on a modern, battle-tested stack: TypeScript, Next.js (App Router), React, Tailwind CSS v4, ShadCN for UI components, Zod for schema validation, Better-Auth for authentication, Stripe for payments, GraphQL and RESTful API support, SQLite for the database, PayloadCMS for content management, and Lenis for buttery-smooth scrolling. Everything is TypeScript-first with strict mode enabled.",
     },
     ar: {
-      question: "ما هي التقنيات المستخدمة في SaaSTARTER؟",
+      question: "ما هي التقنيات المستخدمة في Kinza؟",
       answer:
-        "SaaSTARTER مبني على مجموعة تقنيات حديثة ومُجرَّبة: TypeScript و Next.js (App Router) و React و Tailwind CSS v4 و ShadCN لمكونات الواجهة و Zod للتحقق من المخططات و Better-Auth للمصادقة و Stripe للمدفوعات ودعم GraphQL و RESTful API و SQLite لقاعدة البيانات و PayloadCMS لإدارة المحتوى و Lenis للتمرير السلس. كل شيء مبني بـ TypeScript أولاً مع تفعيل الوضع الصارم.",
+        "Kinza مبني على مجموعة تقنيات حديثة ومُجرَّبة: TypeScript و Next.js (App Router) و React و Tailwind CSS v4 و ShadCN لمكونات الواجهة و Zod للتحقق من المخططات و Better-Auth للمصادقة و Stripe للمدفوعات ودعم GraphQL و RESTful API و SQLite لقاعدة البيانات و PayloadCMS لإدارة المحتوى و Lenis للتمرير السلس. كل شيء مبني بـ TypeScript أولاً مع تفعيل الوضع الصارم.",
     },
     es: {
-      question: "¿Qué tecnologías usa SaaSTARTER?",
+      question: "¿Qué tecnologías usa Kinza?",
       answer:
-        "SaaSTARTER está construido con un stack moderno y probado en batalla: TypeScript, Next.js (App Router), React, Tailwind CSS v4, ShadCN para componentes UI, Zod para validación de esquemas, Better-Auth para autenticación, Stripe para pagos, soporte para GraphQL y RESTful API, SQLite para la base de datos, PayloadCMS para gestión de contenido y Lenis para scroll ultra suave. Todo es TypeScript-first con modo estricto activado.",
+        "Kinza está construido con un stack moderno y probado en batalla: TypeScript, Next.js (App Router), React, Tailwind CSS v4, ShadCN para componentes UI, Zod para validación de esquemas, Better-Auth para autenticación, Stripe para pagos, soporte para GraphQL y RESTful API, SQLite para la base de datos, PayloadCMS para gestión de contenido y Lenis para scroll ultra suave. Todo es TypeScript-first con modo estricto activado.",
     },
   },
   {
@@ -72,19 +72,19 @@ const faqSeedData = [
   {
     order: 4,
     en: {
-      question: "Can I use SaaSTARTER for commercial projects?",
+      question: "Can I use Kinza for commercial projects?",
       answer:
-        "Absolutely. Once you purchase a license, you can use SaaSTARTER to build and deploy as many projects as your license allows. There are no royalties or recurring fees — you own the code and can modify it however you need.",
+        "Absolutely. Once you purchase a license, you can use Kinza to build and deploy as many projects as your license allows. There are no royalties or recurring fees — you own the code and can modify it however you need.",
     },
     ar: {
-      question: "هل يمكنني استخدام SaaSTARTER لمشاريع تجارية؟",
+      question: "هل يمكنني استخدام Kinza لمشاريع تجارية؟",
       answer:
-        "بالتأكيد. بمجرد شراء الترخيص، يمكنك استخدام SaaSTARTER لبناء ونشر أي عدد من المشاريع حسب ما يسمح به ترخيصك. لا توجد رسوم ملكية أو رسوم متكررة — أنت تملك الكود ويمكنك تعديله كما تشاء.",
+        "بالتأكيد. بمجرد شراء الترخيص، يمكنك استخدام Kinza لبناء ونشر أي عدد من المشاريع حسب ما يسمح به ترخيصك. لا توجد رسوم ملكية أو رسوم متكررة — أنت تملك الكود ويمكنك تعديله كما تشاء.",
     },
     es: {
-      question: "¿Puedo usar SaaSTARTER en proyectos comerciales?",
+      question: "¿Puedo usar Kinza en proyectos comerciales?",
       answer:
-        "Por supuesto. Una vez que compres una licencia, puedes usar SaaSTARTER para construir y desplegar tantos proyectos como tu licencia permita. No hay regalías ni tarifas recurrentes — eres dueño del código y puedes modificarlo como necesites.",
+        "Por supuesto. Una vez que compres una licencia, puedes usar Kinza para construir y desplegar tantos proyectos como tu licencia permita. No hay regalías ni tarifas recurrentes — eres dueño del código y puedes modificarlo como necesites.",
     },
   },
   {
@@ -110,17 +110,17 @@ const faqSeedData = [
     en: {
       question: "Do you offer refunds?",
       answer:
-        "Yes. If SaaSTARTER does not meet your expectations, contact us within 14 days of purchase for a full refund. No questions asked. We want you to feel confident in your investment.",
+        "Yes. If Kinza does not meet your expectations, contact us within 14 days of purchase for a full refund. No questions asked. We want you to feel confident in your investment.",
     },
     ar: {
       question: "هل تقدمون استرداد الأموال؟",
       answer:
-        "نعم. إذا لم يلبِّ SaaSTARTER توقعاتك، تواصل معنا خلال 14 يوماً من الشراء لاسترداد كامل المبلغ. بدون أي أسئلة. نريدك أن تشعر بالثقة في استثمارك.",
+        "نعم. إذا لم يلبِّ Kinza توقعاتك، تواصل معنا خلال 14 يوماً من الشراء لاسترداد كامل المبلغ. بدون أي أسئلة. نريدك أن تشعر بالثقة في استثمارك.",
     },
     es: {
       question: "¿Ofrecen reembolsos?",
       answer:
-        "Sí. Si SaaSTARTER no cumple tus expectativas, contáctanos dentro de los 14 días posteriores a la compra para un reembolso completo. Sin preguntas. Queremos que te sientas seguro con tu inversión.",
+        "Sí. Si Kinza no cumple tus expectativas, contáctanos dentro de los 14 días posteriores a la compra para un reembolso completo. Sin preguntas. Queremos que te sientas seguro con tu inversión.",
     },
   },
   {

@@ -1,3 +1,3 @@
-import saastarter from "./saastarter";
+import kinza from "./kinza";
 
-export const productSeedData = [saastarter];
+export const productSeedData = [kinza];

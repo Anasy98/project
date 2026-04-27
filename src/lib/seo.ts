@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const SITE_NAME = "SaaSTARTER";
+export const SITE_NAME = "Kinza";
 
 export const SITE_DESCRIPTION =
   "The only Next.js template that sells itself. Built with shadcn/ui, Stripe, PGlite (local dev), and everything you need to launch a profitable SaaS.";
@@ -8,7 +8,7 @@ export const SITE_DESCRIPTION =
 export const SITE_URL =
   process.env.NEXT_PUBLIC_BETTER_AUTH_URL || "http://localhost:3000";
 
-export const TWITTER_HANDLE = "@saastemly";
+export const TWITTER_HANDLE = "@kinza";
 
 // Base metadata configuration shared across all layouts
 export const baseMetadata: Metadata = {

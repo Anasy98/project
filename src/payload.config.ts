@@ -111,7 +111,7 @@ const getDatabaseUrl = () => {
     }
   }
 
-  return dbUrl || "file:./sqlite-data/saastarter.db";
+  return dbUrl || "file:./sqlite-data/kinza.db";
 };
 
 const stripeInstance = new Stripe(process.env.STRIPE_SECRET_KEY!, {
@@ -416,14 +416,14 @@ const emailAdapter = isDev
   ? undefined // Payload falls back to console logging in dev
   : resendAdapter({
       defaultFromAddress: "noreply@yourdomain.com",
-      defaultFromName: "SaaSTARTER",
+      defaultFromName: "Kinza",
       apiKey: process.env.RESEND_API_KEY || "",
     });
 
 export default buildConfig({
   admin: {
     meta: {
-      titleSuffix: "- SaaStarter",
+      titleSuffix: "- Kinza",
       description: "The best admin panel in the world",
       icons: [
         {
@@ -493,7 +493,7 @@ export default buildConfig({
       collections: ["products", "blogs"],
       uploadsCollection: "media",
       generateTitle: ({ doc }) =>
-        `${(doc as { name?: string; title?: string }).name || (doc as { name?: string; title?: string }).title || "Page"} | SaaSTARTER`,
+        `${(doc as { name?: string; title?: string }).name || (doc as { name?: string; title?: string }).title || "Page"} | Kinza`,
       generateDescription: ({ doc }) =>
         (doc as { description?: string; excerpt?: string }).description ||
         (doc as { description?: string; excerpt?: string }).excerpt ||
@@ -838,7 +838,7 @@ export default buildConfig({
       openapiVersion: "3.1",
       specEndpoint: "/payload-spec.json",
       metadata: {
-        title: "SaaSTARTER API",
+        title: "Kinza API",
         version: "1.0.0",
         description:
           "Enterprise-grade SaaS API with ecommerce, authentication, and content management.",

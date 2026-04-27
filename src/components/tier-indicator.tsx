@@ -83,7 +83,7 @@ export function TierIndicator() {
         />
         <div className={styles.text}>
           <span className={styles.label}>{isLite ? t.lite : t.pro}</span>
-          <CustomLink href="/products/saastarter" className={styles.cta}>
+          <CustomLink href="/products/kinza" className={styles.cta}>
             {t.cta}
           </CustomLink>
         </div>

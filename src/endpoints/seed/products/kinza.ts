@@ -201,9 +201,9 @@ const check = (has: boolean) => (has ? "\u2713" : "\u2014");
 const colWidth = 100;
 
 const productIntro: Record<Locale, string> = {
-  en: "Ship your SaaS in days, not months. SaaStarter is a production-grade Next.js starter kit with four tiers designed to match every stage of your project — from polished marketing pages to a full-stack e-commerce platform with Stripe payments, authentication, and a complete admin dashboard.",
-  ar: "أطلق مشروع SaaS الخاص بك في أيام وليس أشهر. SaaStarter هو قالب Next.js احترافي جاهز للإنتاج بأربعة مستويات مصممة لتناسب كل مرحلة من مشروعك — من صفحات تسويقية مصقولة إلى منصة تجارة إلكترونية متكاملة مع مدفوعات Stripe والمصادقة ولوحة إدارة شاملة.",
-  es: "Lanza tu SaaS en días, no en meses. SaaStarter es un kit de inicio Next.js de nivel producción con cuatro niveles diseñados para cada etapa de tu proyecto — desde páginas de marketing pulidas hasta una plataforma e-commerce completa con pagos Stripe, autenticación y un panel de administración completo.",
+  en: "Ship your SaaS in days, not months. Kinza is a production-grade Next.js starter kit with four tiers designed to match every stage of your project — from polished marketing pages to a full-stack e-commerce platform with Stripe payments, authentication, and a complete admin dashboard.",
+  ar: "أطلق مشروع SaaS الخاص بك في أيام وليس أشهر. Kinza هو قالب Next.js احترافي جاهز للإنتاج بأربعة مستويات مصممة لتناسب كل مرحلة من مشروعك — من صفحات تسويقية مصقولة إلى منصة تجارة إلكترونية متكاملة مع مدفوعات Stripe والمصادقة ولوحة إدارة شاملة.",
+  es: "Lanza tu SaaS en días, no en meses. Kinza es un kit de inicio Next.js de nivel producción con cuatro niveles diseñados para cada etapa de tu proyecto — desde páginas de marketing pulidas hasta una plataforma e-commerce completa con pagos Stripe, autenticación y un panel de administración completo.",
 };
 
 const techStackLine: Record<Locale, string> = {
@@ -269,8 +269,8 @@ function buildLongDescription(locale: Locale) {
 // ─── Product Definition ─────────────────────────────────
 
 const product = {
-  name: "SaaStarter",
-  slug: "saastarter",
+  name: "Kinza",
+  slug: "kinza-case",
   category: "software" as const,
   featured: true,
   description: {

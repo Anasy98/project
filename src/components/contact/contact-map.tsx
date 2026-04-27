@@ -50,7 +50,7 @@ export function ContactMap() {
         >
           <MapPopup>
             <div className="text-center text-sm">
-              <p className="font-semibold">SaaSTARTER</p>
+              <p className="font-semibold">Kinza</p>
               <p className="text-muted-foreground">San Francisco, CA</p>
             </div>
           </MapPopup>

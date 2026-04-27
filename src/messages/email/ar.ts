@@ -1,6 +1,6 @@
 const emailAr = {
   // Brand
-  brandName: "SaaSTARTER",
+  brandName: "Kinza",
 
   // Order Confirmation
   orderConfirmed: "تم تأكيد الطلب",
@@ -22,7 +22,7 @@ const emailAr = {
 
   // Generic branded email
   didNotRequest: "إذا لم تطلب هذا، يمكنك تجاهل هذا البريد الإلكتروني بأمان.",
-  allRightsReserved: "© {year} SaaSTARTER. جميع الحقوق محفوظة.",
+  allRightsReserved: "© {year} Kinza. جميع الحقوق محفوظة.",
 
   // Order Confirmation Text (plain text)
   orderConfirmedText: "تم تأكيد الطلب",

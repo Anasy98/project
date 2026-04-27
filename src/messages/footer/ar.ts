@@ -14,8 +14,9 @@ const messages: FooterMessages = {
   github: "GitHub",
   twitter: "Twitter",
   linkedin: "LinkedIn",
-  tagline: "قالب Next.js SaaS جاهز للإنتاج. أطلق منتجك بشكل أسرع.",
-  copyright: "\u00A9 2026 SaaSTARTER. جميع الحقوق محفوظة.",
+  tagline:
+    "كينزا الحصرية في الدنمارك — نكهات منعشة تُوصَّل للشركات.",
+  copyright: "\u00A9 2026 Kinza Danmark. جميع الحقوق محفوظة.",
 
   // Developers
   developers: "المطورون",

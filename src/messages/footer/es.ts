@@ -15,8 +15,8 @@ const messages: FooterMessages = {
   twitter: "Twitter",
   linkedin: "LinkedIn",
   tagline:
-    "Plantilla SaaS de Next.js lista para producción. Lanza tu producto más rápido.",
-  copyright: "\u00A9 2026 SaaSTARTER. Todos los derechos reservados.",
+    "Refresco Kinza exclusivo en Dinamarca — sabores frescos para empresas.",
+  copyright: "\u00A9 2026 Kinza Danmark. Todos los derechos reservados.",
 
   // Developers
   developers: "Desarrolladores",

@@ -1,5 +1,5 @@
 {
-  "name": "saastarter-next16",
+  "name": "kinza-danmark",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -40,6 +40,7 @@
     "cmdk": "^1.1.1",
     "effect": "^3.21.0",
     "framer-motion": "^12.33.0",
+    "gsap": "^3.15.0",
     "leaflet": "^1.9.4",
     "leaflet-draw": "^1.0.4",
     "leaflet.fullscreen": "^5.3.0",

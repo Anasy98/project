@@ -61,9 +61,15 @@ export async function Footer() {
           <div className="space-y-4 max-w-xs">
             <Link
               href="/"
-              className="font-serif text-xl font-bold text-foreground"
+              className="font-sans text-xl font-bold text-foreground"
             >
-              SaaSTARTER
+              <span className="inline-flex items-center gap-1.5">
+                <span
+                  aria-hidden
+                  className="inline-block size-2.5 rounded-full bg-primary"
+                />
+                KINZA
+              </span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">
               {m.tagline}
@@ -119,9 +125,15 @@ export async function Footer() {
           <div className="space-y-4 flex flex-col items-center">
             <Link
               href="/"
-              className="font-serif text-xl font-bold text-foreground"
+              className="font-sans text-xl font-bold text-foreground"
             >
-              SaaSTARTER
+              <span className="inline-flex items-center gap-1.5">
+                <span
+                  aria-hidden
+                  className="inline-block size-2.5 rounded-full bg-primary"
+                />
+                KINZA
+              </span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">
               {m.tagline}
