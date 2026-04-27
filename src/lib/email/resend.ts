@@ -2,7 +2,15 @@ import { Resend } from "resend";
 
 const isLocal = process.env.NODE_ENV !== "production";
 
-const resend = isLocal ? null : new Resend(process.env.RESEND_API_KEY);
+let _resend: Resend | null = null;
+function getResend(): Resend | null {
+  if (isLocal) return null;
+  if (_resend) return _resend;
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) return null;
+  _resend = new Resend(apiKey);
+  return _resend;
+}
 
 /**
  * Send an email via Resend.
@@ -18,6 +26,7 @@ export async function sendEmail(opts: {
   html: string;
   text?: string;
 }) {
+  const resend = getResend();
   if (isLocal || !resend) {
     console.log("\n📧 [LOCAL EMAIL] ─────────────────────────────────────");
     console.log(`   To:      ${opts.to}`);
