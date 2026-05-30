@@ -660,27 +660,31 @@ export default buildConfig({
               required: true,
               options: [
                 {
-                  label: { en: "Software", ar: "برمجيات", es: "Software" },
-                  value: "software",
+                  label: { en: "T-Shirts", ar: "تي شيرت", es: "Camisetas" },
+                  value: "tshirts",
                 },
                 {
-                  label: { en: "Templates", ar: "قوالب", es: "Plantillas" },
-                  value: "templates",
+                  label: { en: "Sweats", ar: "سويت شيرت", es: "Sudaderas" },
+                  value: "sweats",
                 },
                 {
-                  label: { en: "Courses", ar: "دورات", es: "Cursos" },
-                  value: "courses",
+                  label: { en: "Outerwear", ar: "ملابس خارجية", es: "Abrigos" },
+                  value: "outerwear",
                 },
                 {
-                  label: { en: "Services", ar: "خدمات", es: "Servicios" },
-                  value: "services",
+                  label: { en: "Headwear", ar: "قبعات", es: "Gorras" },
+                  value: "headwear",
                 },
                 {
-                  label: { en: "Other", ar: "أخرى", es: "Otros" },
-                  value: "other",
+                  label: {
+                    en: "Accessories",
+                    ar: "إكسسوارات",
+                    es: "Accesorios",
+                  },
+                  value: "accessories",
                 },
               ],
-              defaultValue: "software",
+              defaultValue: "tshirts",
               admin: {
                 position: "sidebar",
               },

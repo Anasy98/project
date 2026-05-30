@@ -1,70 +1,64 @@
-const messages = {
+import type { ProductsMessages } from "./en";
+
+const messages: ProductsMessages = {
   // Products listing page
-  metaTitle: "المنتجات",
+  metaTitle: "المتجر — Offside Friends",
   metaDescription:
-    "تصفح مجموعتنا من أدوات وقوالب وموارد SaaS المتميزة لتسريع عملك.",
-  pageTitle: "المنتجات.",
-  pageSubtitle: "أدوات وقوالب وموارد متميزة للإطلاق بشكل أسرع.",
+    "تسوّق مجموعة Offside Friends — تيشيرتات قطن عضوي ثقيل، وهوديز، وكنزات، وقبعات، وإكسسوارات. أساسيات راقية لما بعد الملعب.",
+  pageTitle: "المتجر.",
+  pageSubtitle: "أساسيات راقية، تُصنع بكميات صغيرة. مصممة لتعيش فيها.",
   noProductsTitle: "لا توجد منتجات بعد",
-  noProductsDescription: "تحقق مرة أخرى قريبًا للحصول على منتجات جديدة.",
+  noProductsDescription: "عُد قريبًا — الإصدار القادم يصل بعد قليل.",
   backToHome: "العودة إلى الرئيسية",
 
   // Product labels
-  featured: "مميز",
-  selectOptions: "اختر الخيارات",
+  featured: "مميّز",
+  selectOptions: "اختر المقاس",
   details: "التفاصيل",
   free: "مجاني",
-  from: "من",
+  from: "ابتداءً من",
 
   // Product detail page
-  productNotFoundTitle: "المنتج غير موجود | Kinza",
-  backToProducts: "جميع المنتجات",
+  productNotFoundTitle: "المنتج غير موجود | Offside Friends",
+  backToProducts: "كل المنتجات",
   detailsHeading: "التفاصيل",
-  browseMore: "تصفح المزيد من المنتجات",
-  needHelp: "هل تحتاج مساعدة في الاختيار؟",
+  browseMore: "تصفّح المزيد من المنتجات",
+  needHelp: "تحتاج مساعدة في المقاس؟",
 
   // Product category labels
-  categoryTemplates: "قوالب",
-  categoryTools: "أدوات",
-  categoryServices: "خدمات",
-  categoryResources: "موارد",
-  categoryPlugins: "إضافات",
-  categorySoftware: "برمجيات",
-  categoryDigital: "رقمي",
-  categoryPhysical: "مادي",
+  categoryTshirts: "تي شيرت",
+  categorySweats: "سويت شيرت",
+  categoryOuterwear: "ملابس خارجية",
+  categoryHeadwear: "قبعات",
+  categoryAccessories: "إكسسوارات",
 
   // Product detail UI
-  selectTier: "اختر المستوى",
+  selectTier: "اختر المقاس",
   soldOut: "نفد المخزون",
-  oneTime: "دفعة واحدة",
+  oneTime: "شامل الضريبة",
   inStock: "متوفر",
   outOfStock: "غير متوفر",
   quantity: "الكمية",
-  decreaseQuantity: "تقليل الكمية",
+  decreaseQuantity: "إنقاص الكمية",
   increaseQuantity: "زيادة الكمية",
-  addedToCart: "أضيف إلى السلة!",
-  addToCart: "أضف إلن السلة",
-  added: "أضيف!",
-  whatsIncluded: "ما المتضمن",
-  lifetimeAccess: "وصول مدى الحياة لتحديثات المنتج",
-  moneyBackGuarantee: "ضمان استرداد الأموال لمدة 14 يومًا",
-  prioritySupport: "دعم ذو أولوية عبر البريد الإلكتروني",
+  addedToCart: "أُضيف إلى الحقيبة!",
+  addToCart: "أضف إلى الحقيبة",
+  added: "أُضيف!",
+  whatsIncluded: "معلومات مفيدة",
+  lifetimeAccess: "شحن مجاني للطلبات فوق 75€",
+  moneyBackGuarantee: "إرجاع مجاني خلال 30 يومًا",
+  prioritySupport: "شحن محايد كربونيًا",
 
   // Filters & Sorting
-  searchPlaceholder: "ابحث عن المنتجات...",
+  searchPlaceholder: "ابحث في المجموعة...",
   allCategories: "الكل",
   sortNewest: "الأحدث",
-  sortPriceAsc: "السعر: من الأقل إلى الأعلى",
-  sortPriceDesc: "السعر: من الأعلى إلى الأقل",
+  sortPriceAsc: "السعر: من الأقل للأعلى",
+  sortPriceDesc: "السعر: من الأعلى للأقل",
   sortNameAsc: "الاسم: أ إلى ي",
-  noResults: "لا توجد منتجات تطابق البحث",
-  noResultsDescription: "حاول تعديل البحث أو تصفية الفئات.",
-  clearFilters: "مسح الفلاتر",
-
-  // Categories (for filter tabs)
-  categoryCourses: "دورات",
-  categoryOther: "أخرى",
-} as const;
+  noResults: "لا توجد منتجات تطابق عوامل التصفية",
+  noResultsDescription: "حاول تعديل البحث أو فئات التصفية.",
+  clearFilters: "مسح عوامل التصفية",
+};
 
 export default messages;
-export type ProductsMessages = typeof messages;

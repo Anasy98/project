@@ -1,7 +1,8 @@
 const messages = {
   skipToContent: "Skip to content",
+  promo: "Free shipping over €75 · 30-day returns · New SS26 drop is live",
   home: "Home",
-  products: "Products",
+  products: "Shop",
   blog: "Blog",
   contact: "Contact",
   about: "About",

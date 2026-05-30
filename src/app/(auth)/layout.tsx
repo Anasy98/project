@@ -4,7 +4,6 @@ import { Providers } from "../(my-app)/providers";
 import { cookies } from "next/headers";
 import { getMessages } from "@/lib/i18n";
 import { isGoogleAuthEnabled } from "@/lib/auth/options";
-import { TierIndicator } from "@/components/tier-indicator";
 import { generatePageMetadata } from "@/lib/seo";
 import { getGoogleFontsUrl } from "@/lib/color-scheme-fonts";
 import { ColorSchemeName } from "@/components/ui/color-scheme-selector-modal";
@@ -64,7 +63,6 @@ export default async function AuthLayout({
           googleEnabled={googleEnabled}
         >
           {children}
-          <TierIndicator />
         </Providers>
       </body>
     </html>

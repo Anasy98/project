@@ -8,7 +8,6 @@ import React from "react";
 import { cookies } from "next/headers";
 import { importMap } from "./admin/importMap.js";
 import "./custom.scss";
-import { TierIndicator } from "@/components/tier-indicator";
 import { getGoogleFontsUrl } from "@/lib/color-scheme-fonts";
 import { ColorSchemeName } from "@/components/ui/color-scheme-selector-modal.js";
 
@@ -50,7 +49,6 @@ const Layout = async ({ children }: Args) => {
       )}
       <link rel="stylesheet" href={`/colorSchemes/${colorShemeName}.css`} />
       {children}
-      <TierIndicator />
     </RootLayout>
   );
 };

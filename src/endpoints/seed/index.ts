@@ -348,6 +348,7 @@ export const seed = async ({
         longDescription: p.longDescription.en,
         category: p.category,
         featured: p.featured,
+        priceInUSD: p.priceInUSD,
         enableVariants: true,
         variantTypes: [variantType.id],
         images: productMediaIds[i],

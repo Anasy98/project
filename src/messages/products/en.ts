@@ -1,57 +1,54 @@
 const messages = {
   // Products listing page
-  metaTitle: "Products",
+  metaTitle: "Shop — Offside Friends",
   metaDescription:
-    "Browse our collection of premium SaaS tools, templates, and resources to accelerate your business.",
-  pageTitle: "Products.",
-  pageSubtitle: "Premium tools, templates, and resources to ship faster.",
+    "Shop the Offside Friends collection — heavyweight organic-cotton tees, hoodies, crewnecks, caps and accessories. Elevated essentials for off the pitch.",
+  pageTitle: "Shop.",
+  pageSubtitle: "Elevated essentials, made in small batches. Built to live in.",
   noProductsTitle: "No products yet",
-  noProductsDescription: "Check back soon for new products.",
+  noProductsDescription: "Check back soon — the next drop lands shortly.",
   backToHome: "Back to Home",
 
   // Product labels
   featured: "Featured",
-  selectOptions: "Select Options",
+  selectOptions: "Select size",
   details: "Details",
   free: "Free",
   from: "From",
 
   // Product detail page
-  productNotFoundTitle: "Product Not Found | Kinza",
+  productNotFoundTitle: "Product Not Found | Offside Friends",
   backToProducts: "All products",
   detailsHeading: "Details",
   browseMore: "Browse more products",
-  needHelp: "Need help choosing?",
+  needHelp: "Need help with sizing?",
 
   // Product category labels
-  categoryTemplates: "Templates",
-  categoryTools: "Tools",
-  categoryServices: "Services",
-  categoryResources: "Resources",
-  categoryPlugins: "Plugins",
-  categorySoftware: "Software",
-  categoryDigital: "Digital",
-  categoryPhysical: "Physical",
+  categoryTshirts: "T-Shirts",
+  categorySweats: "Sweats",
+  categoryOuterwear: "Outerwear",
+  categoryHeadwear: "Headwear",
+  categoryAccessories: "Accessories",
 
   // Product detail UI
-  selectTier: "Select Tier",
+  selectTier: "Select size",
   soldOut: "Sold out",
-  oneTime: "one-time",
-  inStock: "In Stock",
-  outOfStock: "Out of Stock",
+  oneTime: "incl. VAT",
+  inStock: "In stock",
+  outOfStock: "Out of stock",
   quantity: "Quantity",
   decreaseQuantity: "Decrease quantity",
   increaseQuantity: "Increase quantity",
-  addedToCart: "Added to Cart!",
-  addToCart: "Add to Cart",
+  addedToCart: "Added to bag!",
+  addToCart: "Add to bag",
   added: "Added!",
-  whatsIncluded: "What's included",
-  lifetimeAccess: "Lifetime access to product updates",
-  moneyBackGuarantee: "14-day money-back guarantee",
-  prioritySupport: "Priority email support",
+  whatsIncluded: "Good to know",
+  lifetimeAccess: "Free shipping over €75",
+  moneyBackGuarantee: "Free 30-day returns",
+  prioritySupport: "Ships carbon-neutral",
 
   // Filters & Sorting
-  searchPlaceholder: "Search products...",
+  searchPlaceholder: "Search the collection...",
   allCategories: "All",
   sortNewest: "Newest",
   sortPriceAsc: "Price: Low to High",
@@ -60,11 +57,7 @@ const messages = {
   noResults: "No products match your filters",
   noResultsDescription: "Try adjusting your search or category filters.",
   clearFilters: "Clear Filters",
-
-  // Categories (for filter tabs)
-  categoryCourses: "Courses",
-  categoryOther: "Other",
 } as const;
 
 export default messages;
-export type ProductsMessages = typeof messages;
+export type ProductsMessages = Record<keyof typeof messages, string>;

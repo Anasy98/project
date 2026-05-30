@@ -11,9 +11,7 @@ const RevenueChart = dynamic(
   () => import("./revenue-chart").then((m) => m.RevenueChart),
   {
     ssr: false,
-    loading: () => (
-      <div className="h-75 animate-pulse rounded-lg bg-muted" />
-    ),
+    loading: () => <div className="h-75 animate-pulse rounded-lg bg-muted" />,
   },
 );
 

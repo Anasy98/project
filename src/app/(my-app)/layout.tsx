@@ -4,7 +4,6 @@ import "./globals.css";
 import { Providers } from "./providers";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { TierIndicator } from "@/components/tier-indicator";
 import { CartDrawerWrapper } from "@/components/cart/cart-drawer-wrapper";
 import { baseMetadata } from "@/lib/seo";
 import { getMessages } from "@/lib/i18n";
@@ -68,7 +67,6 @@ export default async function RootLayout({
           />
           {children}
           <Footer />
-          <TierIndicator />
           <CartDrawerWrapper />
         </Providers>
       </body>

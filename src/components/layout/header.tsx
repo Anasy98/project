@@ -80,12 +80,10 @@ export function Header({
   const isRTL = locale?.startsWith("ar");
 
   const navLinks = [
-    { href: "/", label: messages.home },
-    { href: "/about", label: messages.about },
     { href: "/products", label: messages.products },
+    { href: "/about", label: messages.about },
     { href: "/blogs", label: messages.blog },
     { href: "/contact", label: messages.contact },
-    { href: "/api/docs", label: messages.apiDocs },
   ];
 
   // Check if a nav link is active based on current pathname
@@ -124,21 +122,32 @@ export function Header({
       </Link>
 
       <header
-        className="header-scroll fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-xl shadow-lg border-b border-border/50 transition-all"
+        className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border transition-all"
         suppressHydrationWarning
       >
-        <div className="mx-auto max-w-7xl h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between relative">
+        {/* Announcement bar */}
+        <div className="bg-foreground text-background">
+          <div className="mx-auto flex max-w-7xl items-center justify-center gap-2 px-4 py-1.5 text-center text-[10px] font-medium uppercase tracking-[0.18em] sm:text-[11px]">
+            <span
+              aria-hidden
+              className="inline-block size-1 shrink-0 rounded-full bg-accent"
+            />
+            {messages.promo}
+          </div>
+        </div>
+
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between relative py-3">
           {/* Logo */}
           <Link
             href="/"
             className="font-sans text-xl font-bold tracking-tight text-foreground hover:text-primary transition-colors"
           >
-            <span className="inline-flex items-center gap-1.5">
+            <span className="inline-flex items-center gap-1.5 uppercase tracking-tight">
               <span
                 aria-hidden
-                className="inline-block size-2.5 rounded-full bg-primary"
+                className="inline-block size-2.5 rounded-full bg-accent"
               />
-              KINZA
+              Offside Friends
             </span>
           </Link>
 

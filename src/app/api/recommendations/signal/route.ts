@@ -19,11 +19,14 @@ export const POST = (req: Request) =>
     Effect.gen(function* () {
       const { productId, signal } = yield* parseBody(SignalRequestSchema, req);
 
-      // Try to get user ID for personalized signals; fall back to anonymous
+      // Try to get user ID for personalized signals; fall back to anonymous.
+      // catchAllCause (not catchAll) so session-layer defects — e.g. an
+      // uninitialised better-auth instance — degrade to anonymous instead of
+      // failing this best-effort analytics call.
       const auth = yield* Auth;
       const userId = yield* auth.requireUser.pipe(
         Effect.map((u) => u.id),
-        Effect.catchAll(() => Effect.succeed("anonymous")),
+        Effect.catchAllCause(() => Effect.succeed("anonymous")),
       );
 
       yield* Effect.tryPromise(() =>
@@ -44,8 +47,8 @@ export const POST = (req: Request) =>
               operation: "rankingIngestSignals",
             }),
         ),
-        // Don't fail the user action on ingestion errors
-        Effect.catchAll(() => Effect.succeed(undefined)),
+        // Don't fail the user action on ingestion errors (or defects)
+        Effect.catchAllCause(() => Effect.succeed(undefined)),
       );
 
       return ok({ ok: true });

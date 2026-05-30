@@ -3,7 +3,7 @@ import { SITE_NAME, SITE_DESCRIPTION } from "@/lib/seo";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${SITE_NAME} - Ship Your SaaS in Days, Not Months`,
+    name: `${SITE_NAME} - Elevated essentials for off the pitch`,
     short_name: SITE_NAME,
     description: SITE_DESCRIPTION,
     start_url: "/",

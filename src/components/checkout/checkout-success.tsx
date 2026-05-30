@@ -59,7 +59,7 @@ export function CheckoutSuccess({ translations: m }: CheckoutSuccessProps) {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             cartID: cart.id,
-            currency: "USD",
+            currency: "EUR",
             paymentIntentID: paymentIntent,
           }),
         });

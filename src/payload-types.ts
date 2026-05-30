@@ -601,7 +601,7 @@ export interface DiscountCode {
    * Restrict this code to specific product categories. Leave empty to apply to all categories.
    */
   appliesToCategories?:
-    | ("software" | "templates" | "courses" | "services" | "other")[]
+    | ("tshirts" | "sweats" | "outerwear" | "headwear" | "accessories")[]
     | null;
   updatedAt: string;
   createdAt: string;
@@ -643,7 +643,7 @@ export interface Product {
    * Product images (first image is the main image)
    */
   images?: (number | Media)[] | null;
-  category: "software" | "templates" | "courses" | "services" | "other";
+  category: "tshirts" | "sweats" | "outerwear" | "headwear" | "accessories";
   /**
    * Show this product in featured sections
    */

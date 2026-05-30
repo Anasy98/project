@@ -61,11 +61,11 @@ interface Product {
 }
 
 const PRODUCT_CATEGORIES = [
-  "software",
-  "templates",
-  "courses",
-  "services",
-  "other",
+  "tshirts",
+  "sweats",
+  "outerwear",
+  "headwear",
+  "accessories",
 ] as const;
 
 type SortOption = "newest" | "price_asc" | "price_desc" | "name_asc";

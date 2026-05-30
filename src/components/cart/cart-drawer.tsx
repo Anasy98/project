@@ -61,7 +61,7 @@ function formatPrice(priceInCents: number, locale: string): string {
   };
   return new Intl.NumberFormat(localeMap[locale] || locale, {
     style: "currency",
-    currency: "USD",
+    currency: "EUR",
   }).format(priceInCents / 100);
 }
 

@@ -1,3 +1,3 @@
-import kinza from "./kinza";
+import apparel from "./apparel";
 
-export const productSeedData = [kinza];
+export const productSeedData = apparel;

@@ -2,8 +2,10 @@ import type { HeaderMessages } from "./en";
 
 const messages: HeaderMessages = {
   skipToContent: "تخطي إلى المحتوى",
+  promo:
+    "شحن مجاني للطلبات فوق 75€ · إرجاع خلال 30 يومًا · إصدار SS26 الجديد متوفر الآن",
   home: "الرئيسية",
-  products: "المنتجات",
+  products: "المتجر",
   blog: "المدونة",
   contact: "اتصل بنا",
   about: "من نحن",

@@ -1,30 +1,35 @@
 import type { Metadata } from "next";
-import { KinzaLanding } from "@/components/landing/kinza/kinza-landing";
+import {
+  OffsideLanding,
+  type FeaturedProduct,
+} from "@/components/landing/offside/offside-landing";
+import { createServerApiClient } from "@/lib/api/client";
+import { getLocale } from "@/lib/locale";
 import { getMessages } from "@/lib/i18n";
+import { resolveMedia } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Kinza Danmark — Eksklusiv sodavand til virksomheder",
+  title: "Offside Friends — Elevated essentials for off the pitch",
   description:
-    "Kinza sodavand i Danmark. Otte friske smage i 250 ml dåser, leveret direkte til din virksomhed. Cola, Orange, Blackcurrant, Lemon, Citrus, Pomegranate og mere.",
+    "Offside Friends makes premium, minimal apparel with a quiet nod to football culture. Heavyweight organic cotton tees, hoodies and caps — made in small batches, shipped carbon-neutral.",
   keywords: [
-    "Kinza",
-    "Kinza sodavand",
-    "Kinza Danmark",
-    "sodavand til virksomheder",
-    "Cola",
-    "Orange sodavand",
-    "Blackcurrant sodavand",
-    "B2B drikkevarer",
-    "drikkevareleverandør Danmark",
-    "Kinza dåser",
+    "Offside Friends",
+    "elevated essentials",
+    "minimal apparel",
+    "football streetwear",
+    "premium basics",
+    "organic cotton tee",
+    "heavyweight hoodie",
+    "off-season edit",
+    "SS26",
   ],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Kinza Danmark — Eksklusiv sodavand til virksomheder",
+    title: "Offside Friends — Elevated essentials for off the pitch",
     description:
-      "Otte friske Kinza-smage i 250 ml dåser. Bestil hele kasser direkte til din virksomhed.",
+      "Premium, minimal apparel with a quiet nod to football culture. Made with friends, for friends.",
     url: "/",
     type: "website",
     images: [
@@ -32,18 +37,78 @@ export const metadata: Metadata = {
         url: "/logo/main/pwa-512x512.png",
         width: 512,
         height: 512,
-        alt: "Kinza — Eksklusiv sodavand i Danmark",
+        alt: "Offside Friends — Elevated essentials",
       },
     ],
   },
 };
 
+interface ApiProduct {
+  slug?: string | null;
+  name?: string | null;
+  category?: string | null;
+  priceInUSD?: number | null;
+  featured?: boolean | null;
+  images?: unknown[] | null;
+}
+
+/** Fetch the live featured catalog so the landing reflects real, shoppable
+ * products. Fails soft to an empty list if the store isn't seeded yet. */
+async function getFeaturedProducts(locale: string): Promise<FeaturedProduct[]> {
+  try {
+    const api = await createServerApiClient();
+    const { data } = await api.GET("/api/products", {
+      params: {
+        query: {
+          locale,
+          where: {
+            and: [
+              { _status: { equals: "published" } },
+              { featured: { equals: true } },
+            ],
+          },
+          sort: "-createdAt",
+          depth: 1,
+          limit: 8,
+        },
+      },
+    });
+
+    return ((data?.docs ?? []) as ApiProduct[])
+      .map((p): FeaturedProduct | null => {
+        const media = resolveMedia((p.images ?? [])[0]);
+        if (!p.slug || !p.name || !media) return null;
+        return {
+          slug: p.slug,
+          name: p.name,
+          category: p.category ?? "",
+          price: p.priceInUSD ?? 0,
+          imageUrl: media.url,
+          alt: media.alt || p.name,
+        };
+      })
+      .filter((p): p is FeaturedProduct => p !== null);
+  } catch {
+    return [];
+  }
+}
+
 export default async function Home() {
-  const m = await getMessages("home");
+  const locale = await getLocale();
+  const [m, f, featured] = await Promise.all([
+    getMessages("home"),
+    getMessages("footer"),
+    getFeaturedProducts(locale),
+  ]);
 
   return (
     <main id="main-content">
-      <KinzaLanding messages={m} />
+      <OffsideLanding
+        messages={m}
+        footer={f}
+        featured={featured}
+        locale={locale}
+      />
     </main>
   );
 }

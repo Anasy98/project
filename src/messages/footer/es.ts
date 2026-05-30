@@ -15,8 +15,8 @@ const messages: FooterMessages = {
   twitter: "Twitter",
   linkedin: "LinkedIn",
   tagline:
-    "Refresco Kinza exclusivo en Dinamarca — sabores frescos para empresas.",
-  copyright: "\u00A9 2026 Kinza Danmark. Todos los derechos reservados.",
+    "Apparel minimalista y elevada con un guiño discreto a la cultura del fútbol. Hecho con amigos, para amigos.",
+  copyright: "\u00A9 2026 Offside Friends. Todos los derechos reservados.",
 
   // Developers
   developers: "Desarrolladores",

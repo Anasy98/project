@@ -15,8 +15,8 @@ const messages: FooterMessages = {
   twitter: "Twitter",
   linkedin: "LinkedIn",
   tagline:
-    "كينزا الحصرية في الدنمارك — نكهات منعشة تُوصَّل للشركات.",
-  copyright: "\u00A9 2026 Kinza Danmark. جميع الحقوق محفوظة.",
+    "ملابس بسيطة وراقية بلمسة هادئة من ثقافة كرة القدم. صُنعت مع الأصدقاء، من أجل الأصدقاء.",
+  copyright: "© 2026 Offside Friends. جميع الحقوق محفوظة.",
 
   // Developers
   developers: "المطورون",

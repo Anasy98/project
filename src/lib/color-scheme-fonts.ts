@@ -42,7 +42,10 @@ const FONT_CATALOG: Record<string, FontEntry> = {
   "Ubuntu Mono": { name: "Ubuntu Mono", weights: S },
   Geist: { name: "Geist", weights: V },
   "Geist Mono": { name: "Geist Mono", weights: V },
-  "Bricolage Grotesque": { name: "Bricolage Grotesque", weights: "wght@200..800" },
+  "Bricolage Grotesque": {
+    name: "Bricolage Grotesque",
+    weights: "wght@200..800",
+  },
 };
 
 const colorSchemeFonts: Record<ColorSchemeName, string[]> = {
@@ -61,7 +64,7 @@ const colorSchemeFonts: Record<ColorSchemeName, string[]> = {
   darkmatter: ["Geist Mono", "JetBrains Mono"],
   "doom-64": ["Oxanium", "Source Code Pro"],
   "elegant-luxury": ["Poppins", "Libre Baskerville", "IBM Plex Mono"],
-  graphite: ["Bricolage Grotesque", "Outfit", "JetBrains Mono"],
+  graphite: ["Geist", "Geist Mono"],
   "kodama-grove": ["Merriweather", "Source Serif 4", "JetBrains Mono"],
   "midnight-bloom": ["Montserrat", "Playfair Display", "Source Code Pro"],
   "mocha-mousse": ["DM Sans"],

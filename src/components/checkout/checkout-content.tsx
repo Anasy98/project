@@ -77,7 +77,7 @@ export function CheckoutContent({
     const amount = value ?? 0;
     return new Intl.NumberFormat(locale, {
       style: "currency",
-      currency: "USD",
+      currency: "EUR",
       numberingSystem: locale === "ar" ? "arab" : "latn",
     }).format(amount / 100);
   };

@@ -16,15 +16,6 @@ export async function Footer() {
         { label: m.faq, href: "/faq" },
       ],
     },
-    developers: {
-      title: m.developers,
-      links: [
-        { label: m.apiDocs, href: "/api/docs" },
-        { label: m.openApiSpec, href: "/api/openapi.json" },
-        { label: m.llmsTxt, href: "/llms.txt" },
-        { label: m.humanDocs, href: "/to-humans.md" },
-      ],
-    },
     legal: {
       title: m.legal,
       links: [
@@ -63,12 +54,12 @@ export async function Footer() {
               href="/"
               className="font-sans text-xl font-bold text-foreground"
             >
-              <span className="inline-flex items-center gap-1.5">
+              <span className="inline-flex items-center gap-1.5 uppercase tracking-tight">
                 <span
                   aria-hidden
-                  className="inline-block size-2.5 rounded-full bg-primary"
+                  className="inline-block size-2.5 rounded-full bg-accent"
                 />
-                KINZA
+                Offside Friends
               </span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">
@@ -127,12 +118,12 @@ export async function Footer() {
               href="/"
               className="font-sans text-xl font-bold text-foreground"
             >
-              <span className="inline-flex items-center gap-1.5">
+              <span className="inline-flex items-center gap-1.5 uppercase tracking-tight">
                 <span
                   aria-hidden
-                  className="inline-block size-2.5 rounded-full bg-primary"
+                  className="inline-block size-2.5 rounded-full bg-accent"
                 />
-                KINZA
+                Offside Friends
               </span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">

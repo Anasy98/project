@@ -13,8 +13,8 @@ const messages = {
   twitter: "Twitter",
   linkedin: "LinkedIn",
   tagline:
-    "Exclusive Kinza soda in Denmark — fresh flavors delivered to businesses.",
-  copyright: "\u00A9 2026 Kinza Danmark. All rights reserved.",
+    "Elevated, minimal apparel with a quiet nod to football culture. Made with friends, for friends.",
+  copyright: "\u00A9 2026 Offside Friends. All rights reserved.",
 
   // Developers
   developers: "Developers",

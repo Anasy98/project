@@ -1,12 +1,50 @@
 import { SaaSignalClient } from "saasignal";
 
 let _client: SaaSignalClient | null = null;
+let _stub: SaaSignalClient | null = null;
+
+/**
+ * SaaSignal is optional infrastructure (search, ranking, analytics). It is only
+ * active when a real token is configured. A missing or placeholder token (e.g.
+ * during local development) disables it gracefully instead of hanging on calls
+ * to an unreachable API.
+ */
+export function isSaaSignalEnabled(): boolean {
+  const token = process.env.SAASIGNAL_TOKEN;
+  return !!token && !token.includes("placeholder");
+}
+
+/**
+ * A no-op stand-in for the SaaSignal client. Any property access returns the
+ * same proxy, and any call resolves immediately to an empty result — so every
+ * helper below degrades to a fast no-op when SaaSignal is disabled.
+ */
+function getStubClient(): SaaSignalClient {
+  if (_stub) return _stub;
+  const emptyResult = {
+    results: [],
+    items: [],
+    hits: [],
+    documents: [],
+    data: null,
+    value: 0,
+    ok: true,
+  };
+  const handler: ProxyHandler<() => unknown> = {
+    get: (_target, prop) => {
+      if (prop === "then") return undefined; // not a thenable
+      return proxy;
+    },
+    apply: () => Promise.resolve(emptyResult),
+  };
+  const proxy = new Proxy(function () {}, handler);
+  _stub = proxy as unknown as SaaSignalClient;
+  return _stub;
+}
 
 function getClient(): SaaSignalClient {
-  if (!process.env.SAASIGNAL_TOKEN) {
-    throw new Error(
-      "SAASIGNAL_TOKEN is required. Set it in your .env file to enable search, analytics, channels, and background jobs.",
-    );
+  if (!isSaaSignalEnabled()) {
+    return getStubClient();
   }
   if (!_client) {
     _client = new SaaSignalClient({ token: process.env.SAASIGNAL_TOKEN });

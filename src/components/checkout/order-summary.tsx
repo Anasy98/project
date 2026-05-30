@@ -54,7 +54,7 @@ export function OrderSummary({
   const formatLocalizedCurrency = (amount: number) => {
     return new Intl.NumberFormat(locale, {
       style: "currency",
-      currency: "USD",
+      currency: "EUR",
       numberingSystem: locale === "ar" ? "arab" : "latn",
     }).format(amount / 100);
   };

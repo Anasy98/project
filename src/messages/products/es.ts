@@ -1,71 +1,65 @@
-const messages = {
+import type { ProductsMessages } from "./en";
+
+const messages: ProductsMessages = {
   // Products listing page
-  metaTitle: "Productos",
+  metaTitle: "Tienda — Offside Friends",
   metaDescription:
-    "Explora nuestra colección de herramientas, plantillas y recursos SaaS premium para acelerar tu negocio.",
-  pageTitle: "Productos.",
+    "Compra la colección Offside Friends — camisetas de algodón orgánico de gramaje alto, sudaderas, gorras y accesorios. Esenciales elevados para fuera del campo.",
+  pageTitle: "Tienda.",
   pageSubtitle:
-    "Herramientas, plantillas y recursos premium para lanzar más rápido.",
+    "Esenciales elevados, en lotes pequeños. Hechos para vivir en ellos.",
   noProductsTitle: "Aún no hay productos",
-  noProductsDescription: "Vuelve pronto para ver nuevos productos.",
+  noProductsDescription: "Vuelve pronto — el próximo drop llega en breve.",
   backToHome: "Volver al inicio",
 
   // Product labels
   featured: "Destacado",
-  selectOptions: "Seleccionar opciones",
+  selectOptions: "Elegir talla",
   details: "Detalles",
   free: "Gratis",
   from: "Desde",
 
   // Product detail page
-  productNotFoundTitle: "Producto no encontrado | Kinza",
+  productNotFoundTitle: "Producto no encontrado | Offside Friends",
   backToProducts: "Todos los productos",
   detailsHeading: "Detalles",
-  browseMore: "Explorar más productos",
-  needHelp: "¿Necesitas ayuda para elegir?",
+  browseMore: "Ver más productos",
+  needHelp: "¿Necesitas ayuda con la talla?",
 
   // Product category labels
-  categoryTemplates: "Plantillas",
-  categoryTools: "Herramientas",
-  categoryServices: "Servicios",
-  categoryResources: "Recursos",
-  categoryPlugins: "Complementos",
-  categorySoftware: "Software",
-  categoryDigital: "Digital",
-  categoryPhysical: "Físico",
+  categoryTshirts: "Camisetas",
+  categorySweats: "Sudaderas",
+  categoryOuterwear: "Abrigos",
+  categoryHeadwear: "Gorras",
+  categoryAccessories: "Accesorios",
 
   // Product detail UI
-  selectTier: "Seleccionar nivel",
+  selectTier: "Elegir talla",
   soldOut: "Agotado",
-  oneTime: "pago único",
+  oneTime: "IVA incl.",
   inStock: "En stock",
   outOfStock: "Agotado",
   quantity: "Cantidad",
-  decreaseQuantity: "Disminuir cantidad",
+  decreaseQuantity: "Reducir cantidad",
   increaseQuantity: "Aumentar cantidad",
-  addedToCart: "¡Añadido al carrito!",
-  addToCart: "Añadir al carrito",
+  addedToCart: "¡Añadido a la bolsa!",
+  addToCart: "Añadir a la bolsa",
   added: "¡Añadido!",
-  whatsIncluded: "Qué incluye",
-  lifetimeAccess: "Acceso de por vida a actualizaciones del producto",
-  moneyBackGuarantee: "Garantía de devolución de 14 días",
-  prioritySupport: "Soporte prioritario por correo electrónico",
+  whatsIncluded: "Bueno saber",
+  lifetimeAccess: "Envío gratis en pedidos +75 €",
+  moneyBackGuarantee: "Devoluciones gratis en 30 días",
+  prioritySupport: "Envío neutro en carbono",
 
   // Filters & Sorting
-  searchPlaceholder: "Buscar productos...",
-  allCategories: "Todos",
-  sortNewest: "Más recientes",
-  sortPriceAsc: "Precio: menor a mayor",
-  sortPriceDesc: "Precio: mayor a menor",
+  searchPlaceholder: "Busca en la colección...",
+  allCategories: "Todo",
+  sortNewest: "Más nuevos",
+  sortPriceAsc: "Precio: de menor a mayor",
+  sortPriceDesc: "Precio: de mayor a menor",
   sortNameAsc: "Nombre: A a Z",
-  noResults: "No hay productos que coincidan",
-  noResultsDescription: "Intenta ajustar tu búsqueda o filtros de categoría.",
+  noResults: "Ningún producto coincide con tus filtros",
+  noResultsDescription: "Prueba a ajustar tu búsqueda o filtros de categoría.",
   clearFilters: "Limpiar filtros",
-
-  // Categories (for filter tabs)
-  categoryCourses: "Cursos",
-  categoryOther: "Otros",
-} as const;
+};
 
 export default messages;
-export type ProductsMessages = typeof messages;

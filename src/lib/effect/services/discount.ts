@@ -199,7 +199,7 @@ export const DiscountLive = Layer.effect(
           ) {
             const minFormatted = new Intl.NumberFormat("en-US", {
               style: "currency",
-              currency: "USD",
+              currency: "EUR",
             }).format(discount.minimumOrderAmount / 100);
 
             return yield* new InvalidDiscountError({
